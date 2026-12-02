@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.adriano.cabanabagana",
+    "sha256_cert_fingerprints": ["2C:4E:12:23:B7:09:1C:56:E5:29:89:70:FE:42:3A:02:9B:D6:ED:2A:B4:89:64:76:76:AE:65:DA:55:A5:91:E6"]
+  }
+}]
